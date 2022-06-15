@@ -16,7 +16,7 @@ Zusammenfassend verfügt _hin&weg_ über vielfältige Möglichkeiten, je nach Fr
 
 # Welche Anleitungen existieren für _hin&weg_?
 
-Im __hin&weg_-Forum_ sind Sie eingeladen, mit anderen Nutzer:innen in Austausch zu treten. Dabei können Sie möglicherweise bereits ähnliche Fragen, Problemstellungen und passende Antworten finden oder auch ganz neue Inspirationen durch vielfältige Nutzer:innenberichte erlangen.
+Im [__hin&weg_-Forum_](https://github.com/ifl-geovis/hin-und-weg/discussions) sind Sie eingeladen, mit anderen Nutzer:innen in Austausch zu treten. Dabei können Sie möglicherweise bereits ähnliche Fragen, Problemstellungen und passende Antworten finden oder auch ganz neue Inspirationen durch vielfältige Nutzer:innenberichte erlangen.
 
 Mithilfe unserer [Video-Tutorials](https://hin-und-weg.online/unterstuetzungsmaterialien/) werden ebenfalls verschiedene Anwendungsbeispiele und Nutzungsmöglichkeiten im Video-Format dargestellt. Dadurch ist eine leichtere Nachvollziehbarkeit der Thematik und Anwendung gewährleistet.
 
